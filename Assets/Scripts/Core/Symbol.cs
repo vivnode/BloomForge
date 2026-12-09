@@ -1,8 +1,8 @@
 namespace BloomForge.Core
 {
     public enum Symbol
-    {
-        Sun,         // Wild
+   {
+       Sun,         // Wild
         Fertilizer,  // Scatter: triggers Bloom Spins
         Flower,      // highest pay
         Butterfly,   // high pay
