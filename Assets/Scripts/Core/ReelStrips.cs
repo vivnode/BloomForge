@@ -1,10 +1,11 @@
 namespace BloomForge.Core
 {
-    /// <summary>
-    /// The symbols on each reel, in order, for the ~94% RTP version.
-    /// Rarer symbols appear fewer times. Sun (wild) appears only on reels 2-4.
-    /// Each reel has one Fertilizer, spaced so only one can show at a time.
-    /// </summary>
+    /* Disclaimer: I used Claude to create a Python script to tune the RTP toward 94%, then confirmed 
+     * it with my own C# simulator in ReelSet.cs. 
+     * The symbols on each reel, in order, for ~94% RTP.
+     * Rarer symbols appear fewer times and sun (wild) only appears on reels 2-4.
+     * Each reel has at most, one fertilizer (scatter). */
+
     public static class ReelStrips
     {
         public static readonly Symbol[][] Rtp94 =
