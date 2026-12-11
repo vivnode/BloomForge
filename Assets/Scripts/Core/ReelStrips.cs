@@ -1,11 +1,10 @@
 namespace BloomForge.Core
 {
-    /* Disclaimer: I used Claude to create a Python script to tune the RTP toward 94%, then confirmed 
-     * it with my own C# simulator in ReelSet.cs. 
+    /* Disclaimer: I used Claude to create a Python script to tune the RTP toward 94%.
+     * I plan to verify it with my own C# simulator, built on ReelSet, as a next step. *
      * The symbols on each reel, in order, for ~94% RTP.
      * Rarer symbols appear fewer times and sun (wild) only appears on reels 2-4.
      * Each reel has at most, one fertilizer (scatter). */
-
     public static class ReelStrips
     {
         public static readonly Symbol[][] Rtp94 =
